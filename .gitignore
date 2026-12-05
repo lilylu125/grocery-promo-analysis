@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ---
+# Raw data and the database never go to GitHub (causal_data.csv is several hundred MB; GitHub rejects files over 100 MB)
+data/
+*.duckdb
+*.duckdb.wal
+
+# OS / editor clutter
+.DS_Store
+.vscode/
